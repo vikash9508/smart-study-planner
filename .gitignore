@@ -1,0 +1,78 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+exports/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing & linters
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+
+# Local SQLite databases & sidecar files (preserve data/.gitkeep)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+data/*
+!data/.gitkeep
+
+# Secrets & environment configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+
+# Temporary files, exports & logs
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.log
+*.ics
+*.csv
+logs/
+
+# OS & editor files
+.DS_Store
+.AppleDouble
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.sublime-*
